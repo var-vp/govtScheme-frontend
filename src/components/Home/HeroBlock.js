@@ -1,7 +1,7 @@
 import React from 'react';
 import styled from 'styled-components';
 import { Button } from 'antd';
-import { Container, Row, Col } from '../common/Container';
+import { Container } from '../common/Container';
 
 const HeroSection = styled.section`
   padding: 120px 0;
