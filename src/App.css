@@ -36,3 +36,80 @@
     transform: rotate(360deg);
   }
 }
+
+/* simple layout helpers */
+body {
+  background: #f5f7fb;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  color: #222;
+}
+
+.card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+/* Hero and layout inspired by india.gov.in */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12px;
+  margin: 24px 0;
+}
+.hero img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.objectives-bar {
+  display: flex;
+  gap: 12px;
+  background: linear-gradient(90deg,#fff,#f7fbff);
+  padding: 12px;
+  border-radius: 8px;
+  align-items: center;
+  margin: 12px 0 20px 0;
+  overflow-x: auto;
+}
+.objective {
+  min-width: 280px;
+  padding: 8px 12px;
+  background: #fff;
+  border-radius: 6px;
+  border: 1px solid #e6eef9;
+}
+.objective h4 {
+  margin: 0 0 6px 0;
+  font-size: 14px;
+}
+.objective p { margin: 0; font-size: 13px; color: #333 }
+
+.categories {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+.category-card {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #fff;
+  border: 1px solid #eef6ff;
+  cursor: pointer;
+}
+.cat-icon { font-size: 20px }
+.cat-label { font-size: 13px }
+
+.news-list { list-style: none; padding: 0; margin: 8px 0 0 0 }
+.news-list li { padding: 8px 0; border-bottom: 1px dashed #eee; display: flex; justify-content: space-between; align-items: center }
+.news-date { font-size: 12px; color: #888 }
+
+footer a { color: #007bff; text-decoration: none }

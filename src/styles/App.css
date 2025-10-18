@@ -1,0 +1,133 @@
+.eligibility-form {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+}
+
+.eligibility-form h2 {
+  text-align: center;
+  color: #05339C;
+  margin-bottom: 2rem;
+  font-size: 28px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.form-group input,
+.form-group select {
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: all 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #41A67E;
+  box-shadow: 0 0 0 2px rgba(65, 166, 126, 0.2);
+  outline: none;
+}
+
+.checkbox-group {
+  flex-direction: row;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.checkbox-group input[type="checkbox"] {
+  width: auto;
+  margin-right: 0.5rem;
+}
+
+.submit-button {
+  display: block;
+  width: 100%;
+  max-width: 300px;
+  margin: 2rem auto 0;
+  padding: 1rem;
+  background: #41A67E;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.submit-button:hover {
+  background: #3a9671;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(65, 166, 126, 0.3);
+}
+
+.error-message {
+  background: #fff2f0;
+  border: 1px solid #ffccc7;
+  padding: 1rem;
+  margin: 1rem 0;
+  border-radius: 6px;
+  color: #ff4d4f;
+}
+
+.loading {
+  text-align: center;
+  padding: 2rem;
+  color: #666;
+}
+
+.schemes-section {
+  margin-top: 3rem;
+}
+
+.schemes-section h3 {
+  color: #05339C;
+  font-size: 24px;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.error-message {
+  color: #ff4d4f;
+  margin: 1rem 0;
+  padding: 0.75rem;
+  background: #fff2f0;
+  border: 1px solid #ffccc7;
+  border-radius: 4px;
+}
+
+.schemes-section {
+  margin-top: 2rem;
+}
+
+.schemes-section h3 {
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+  color: #222;
+}
+
+.loading {
+  text-align: center;
+  padding: 2rem;
+  color: #666;
+}
