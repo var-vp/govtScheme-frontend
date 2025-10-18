@@ -56,10 +56,10 @@ const Footer = () => {
           <Col span={8}>
             <Title>Follow Us</Title>
             <SocialIcons>
-              <a href="https://www.facebook.com/mygovindia" target="_blank" aria-label="facebook"><FacebookOutlined /></a>
-              <a href="https://twitter.com/MyGovIndia" target="_blank" aria-label="twitter"><TwitterOutlined /></a>
-              <a href="https://www.instagram.com/indian_schemes/" target="_blank" aria-label="instagram"><InstagramOutlined /></a>
-              <a href="https://www.youtube.com/user/MyGovIndia" target="_blank" aria-label="youtube"><YoutubeOutlined /></a>
+              <a href="https://www.facebook.com/mygovindia" target="_blank" rel="noopener noreferrer" aria-label="facebook"><FacebookOutlined /></a>
+              <a href="https://twitter.com/MyGovIndia" target="_blank" rel="noopener noreferrer" aria-label="twitter"><TwitterOutlined /></a>
+              <a href="https://www.instagram.com/indian_schemes/" target="_blank" rel="noopener noreferrer" aria-label="instagram"><InstagramOutlined /></a>
+              <a href="https://www.youtube.com/user/MyGovIndia" target="_blank" rel="noopener noreferrer" aria-label="youtube"><YoutubeOutlined /></a>
             </SocialIcons>
           </Col>
         </Row>
