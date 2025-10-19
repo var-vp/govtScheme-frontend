@@ -1,4 +1,4 @@
-const API_BASE_URL = "http://localhost:5001"; // your backend port
+const API_BASE_URL = "https://govtscheme-backend-hwasand2h6dtcngs.canadacentral-01.azurewebsites.net"; // your backend port
 
 export async function fetchSchemes(userData) {
   // backend exposes POST /recommend
